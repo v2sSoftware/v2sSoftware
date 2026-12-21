@@ -1,8 +1,7 @@
 
-<!-- ================= BRAND HEADER ================= -->
-
-<div align="center">
-
+<!-- ================================================== -->
+<!--           V2S SOFTWARE SOLUTIONS                   -->
+<!-- ================================================== -->
 
 <p align="center">
   <picture>
@@ -11,110 +10,140 @@
     <source media="(prefers-color-scheme: light)"
             srcset="./assets/v2s-logo.webp">
     <img src="./assets/v2s-logo.webp"
-         width="85%"
+         width="90%"
          alt="V2S Software Solutions">
   </picture>
 </p>
 
+<!-- ================= ANIMATED HEADER ================= -->
 
-<br/>
+<p align="center">
+  <img width="100%"
+       src="https://capsule-render.vercel.app/api?type=waving&color=0:06162F,35:08275D,70:007BFF,100:00D5DF&height=200&section=header&text=Code%20That%20Solves.%20Solutions%20That%20Scale.&fontSize=25&fontColor=ffffff&fontAlignY=35&animation=fadeIn"
+       alt="Code That Solves. Solutions That Scale." />
+</p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:06162F,50:082B59,100:007BFF&height=120&text=Code%20That%20Solves.%20Solutions%20That%20Scale.&fontSize=27&fontColor=ffffff&fontAlignY=50" alt="V2S tagline"/>
+<!-- ================= TYPING ANIMATION ================= -->
 
-<br/>
+<p align="center">
+  <a href="https://v2ssoftware.netlify.app/">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00A8F3&center=true&vCenter=true&width=850&lines=Custom+Software+Development;Modern+Web+%26+Mobile+Applications;Intelligent+Business+Automation;Scalable+Digital+Solutions;Your+Technology+Development+Partner"
+         alt="V2S software development services" />
+  </a>
+</p>
 
-![Status](https://img.shields.io/badge/Available_for_Projects-00B894?style=for-the-badge)
-![Company](https://img.shields.io/badge/V2S-Software_Solutions-0066CC?style=for-the-badge)
-![Focus](https://img.shields.io/badge/Focus-Digital_Transformation-00B8D4?style=for-the-badge)
+<!-- ================= STATUS BADGES ================= -->
 
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/Available_for_Projects-00B894?style=for-the-badge&logo=checkmarx&logoColor=white" />
+  <img src="https://img.shields.io/badge/Global_Collaboration-007BFF?style=for-the-badge&logo=googleearth&logoColor=white" />
+  <img src="https://img.shields.io/badge/Digital_Innovation-00B8D4?style=for-the-badge&logo=lightning&logoColor=white" />
+</p>
+
+<p align="center">
+  <a href="https://v2ssoftware.netlify.app/">
+    <img src="https://img.shields.io/badge/Visit_Website-0066CC?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/v2ssoftware-solutions/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:v2ssoftwaresolutions@gmail.com">
+    <img src="https://img.shields.io/badge/Contact_Us-08275D?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-## 🏢 About V2S Software Solutions
+## About V2S Software Solutions
 
-**V2S Software Solutions** is a software development company focused on building innovative, scalable and business-driven digital solutions.
+**V2S Software Solutions** is a software development company focused on transforming business ideas into innovative, scalable and reliable digital products.
 
-We help businesses transform their ideas and operational challenges into powerful software products.
+We specialize in developing customized software, modern web applications, mobile applications and automated business systems that help organizations streamline operations and accelerate growth.
 
-Our mission is to deliver technology that simplifies operations, improves productivity and supports sustainable business growth.
+Our approach combines technology, creativity and business understanding to deliver solutions that solve real-world challenges.
 
-- 🌐 Global business collaboration
-- 💻 Custom software development
-- 📱 Modern web and mobile applications
-- ⚙️ Business process automation
-- 🤝 Long-term technology partnerships
+### Our Mission
+
+To empower businesses with reliable, scalable and cost-effective digital solutions that improve productivity and create long-term value.
+
+### Our Vision
+
+To become a trusted technology development partner for businesses, startups and organizations worldwide.
 
 ---
 
-## 🚀 Our Services
+## Our Services
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🌐 Web Development
+### Web Development
 
 - Corporate websites
-- Web applications
 - E-commerce platforms
-- Responsive web design
+- Business web applications
+- Responsive websites
+- Progressive web applications
 
 </td>
 <td width="50%" valign="top">
 
-### 📱 Mobile App Development
+### Mobile App Development
 
 - Android applications
 - iOS applications
-- Cross-platform apps
-- Business applications
+- Cross-platform applications
+- Business mobile apps
+- API integration
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
 
-### 💻 Custom Software
+### Custom Software Development
 
-- Business management systems
-- CRM & ERP solutions
+- Enterprise applications
+- CRM & ERP systems
 - Inventory management
 - Admin dashboards
+- Business management systems
 
 </td>
 <td width="50%" valign="top">
 
-### ⚙️ Business Automation
+### Business Automation
 
 - Workflow automation
 - Process optimization
-- API integration
+- System integration
+- API development
 - Digital transformation
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
 
-### 🎨 UI/UX Design
+### UI/UX Design
 
 - User interface design
 - Wireframing
 - Interactive prototypes
 - Design systems
+- User experience optimization
 
 </td>
 <td width="50%" valign="top">
 
-### 🔧 Maintenance & Support
+### Maintenance & Support
 
 - Software maintenance
 - Performance optimization
 - Feature enhancements
 - Technical support
+- Application updates
 
 </td>
 </tr>
@@ -122,81 +151,200 @@ Our mission is to deliver technology that simplifies operations, improves produc
 
 ---
 
-## 🛠️ Technology Stack
+## Technology Stack
 
-<div align="center">
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=800&color=00B8D4&center=true&vCenter=true&width=700&lines=Modern+Technology+Stack;Frontend+%7C+Backend+%7C+Database;Cloud+%7C+Mobile+%7C+DevOps"
+       alt="Technology stack" />
+</p>
 
-### Frontend
+### Frontend Development
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-08275D?style=for-the-badge&logo=react&logoColor=61DAFB)
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,angular&theme=dark" />
+</p>
 
-### Backend
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=bootstrap,tailwind,sass,redux,materialui,vite&theme=dark" />
+</p>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+### Backend Development
 
-### Database
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,python,django,flask,fastapi,php,laravel&theme=dark" />
+</p>
 
-![MySQL](https://img.shields.io/badge/MySQL-0066CC?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,spring,dotnet,cs&theme=dark" />
+</p>
 
-### Tools
+### Mobile App Development
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-08275D?style=for-the-badge&logo=github&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio,kotlin,swift,react&theme=dark" />
+</p>
 
-</div>
+### Database Management
 
----
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,redis,firebase,oracle&theme=dark" />
+</p>
 
-## 📦 Our Software Solutions
+### Cloud & Deployment
 
-| Solution | Business Application |
-|---|---|
-| E-commerce | Online stores and order management |
-| Inventory | Stock and warehouse management |
-| CRM | Customer and sales management |
-| ERP | Integrated business operations |
-| POS & Billing | Retail billing and invoicing |
-| Booking Systems | Appointment management |
-| Analytics | Business reporting and dashboards |
-| Mobile Apps | Mobile-first business solutions |
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=aws,azure,gcp,vercel,netlify,docker,kubernetes&theme=dark" />
+</p>
 
----
+### DevOps & Development Tools
 
-## 🎯 Why Choose V2S?
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,linux,nginx,vscode,postman&theme=dark" />
+</p>
 
-- **Customized** — Solutions tailored to business requirements.
-- **Scalable** — Architecture designed for future growth.
-- **Modern** — Clean, intuitive and responsive interfaces.
-- **Efficient** — Technology that simplifies business operations.
-- **Collaborative** — Transparent communication throughout development.
-- **Supportive** — Ongoing maintenance and improvements.
+### UI/UX & Design
 
----
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=figma,ai,ps&theme=dark" />
+</p>
 
-## 🔄 Our Development Process
+### API & Integration
 
-<div align="center">
-
-![Discovery](https://img.shields.io/badge/01-Discovery-08275D?style=for-the-badge)
-![Planning](https://img.shields.io/badge/02-Planning-104A91?style=for-the-badge)
-![Design](https://img.shields.io/badge/03-Design-0066CC?style=for-the-badge)
-
-![Development](https://img.shields.io/badge/04-Development-007BFF?style=for-the-badge)
-![Testing](https://img.shields.io/badge/05-Testing-0099E5?style=for-the-badge)
-![Deployment](https://img.shields.io/badge/06-Deployment-00B8D4?style=for-the-badge)
-![Support](https://img.shields.io/badge/07-Support-08275D?style=for-the-badge)
-
-</div>
+<p align="left">
+  <img src="https://img.shields.io/badge/REST_API-0066CC?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" />
+  <img src="https://img.shields.io/badge/JSON-08275D?style=for-the-badge&logo=json&logoColor=white" />
+  <img src="https://img.shields.io/badge/Webhooks-00B8D4?style=for-the-badge" />
+</p>
 
 ---
 
-## 🤝 Let's Collaborate
+## Software Solutions
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### E-commerce Solutions
+
+- Online shopping platforms
+- Product management
+- Order management
+- Payment integration
+
+</td>
+<td width="50%" valign="top">
+
+### Inventory Management
+
+- Stock tracking
+- Warehouse management
+- Purchase management
+- Inventory reports
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### CRM Solutions
+
+- Customer management
+- Lead tracking
+- Sales pipeline
+- Customer analytics
+
+</td>
+<td width="50%" valign="top">
+
+### ERP Solutions
+
+- Business operations
+- Employee management
+- Financial management
+- Integrated reporting
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### POS & Billing Systems
+
+- Retail billing
+- Invoice generation
+- Sales management
+- Transaction reports
+
+</td>
+<td width="50%" valign="top">
+
+### Booking Systems
+
+- Appointment scheduling
+- Reservation management
+- Automated notifications
+- Admin dashboards
+
+</td>
+</tr>
+</table>
+
+---
+
+## Why Choose V2S?
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Customized_Solutions-08275D?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Scalable_Architecture-0066CC?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Business_Focused-007BFF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Transparent_Communication-0099E5?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Modern_Design-00B8D4?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Long_Term_Support-08275D?style=for-the-badge" />
+</p>
+
+- **Customized:** Solutions tailored to business requirements.
+- **Scalable:** Architecture designed for future growth.
+- **Modern:** Clean, intuitive and responsive interfaces.
+- **Efficient:** Technology that simplifies business operations.
+- **Collaborative:** Transparent communication throughout development.
+- **Supportive:** Ongoing maintenance and improvements.
+
+---
+
+## Our Development Process
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:08275D,50:0066CC,100:00B8D4&height=65&text=From%20Idea%20to%20Deployment&fontSize=22&fontColor=ffffff&animation=fadeIn" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/01-Discovery-08275D?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/02-Planning-104A91?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/03-Design-0066CC?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/04-Development-007BFF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/05-Testing-0099E5?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/06-Deployment-00B8D4?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/07-Support-08275D?style=for-the-badge" />
+</p>
+
+---
+
+## GitHub Activity
+
+<p align="center">
+  <img width="49%"
+       src="https://github-readme-stats.vercel.app/api?username=v2ssoftwaresolutions&show_icons=true&hide_border=true&bg_color=06162F&title_color=00B8D4&text_color=FFFFFF&icon_color=007BFF"
+       alt="GitHub statistics" />
+
+  <img width="49%"
+       src="https://github-readme-stats.vercel.app/api/top-langs/?username=v2ssoftwaresolutions&layout=compact&hide_border=true&bg_color=06162F&title_color=00B8D4&text_color=FFFFFF"
+       alt="Most used languages" />
+</p>
+
+---
+
+## Let's Collaborate
 
 We welcome collaboration with:
 
@@ -207,44 +355,45 @@ We welcome collaboration with:
 - Software development agencies
 - Technology partners
 
-**Have a business idea? Let's build it together.**
-
----
-
-## 📬 Connect With Us
-
-<div align="center">
-
-[![Website](https://img.shields.io/badge/Website-Visit_Us-0066CC?style=for-the-badge&logo=googlechrome&logoColor=white)](https://v2ssoftware.netlify.app/)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/v2ssoftware-solutions/)
-
-[![Email](https://img.shields.io/badge/Email-Contact_Us-08275D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:v2ssoftwaresolutions@gmail.com)
-
-</div>
-
----
-
-<div align="center">
-
-
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)"
-            srcset="./assets/v2s-dark-theme.webp">
-    <source media="(prefers-color-scheme: light)"
-            srcset="./assets/v2s-logo.webp">
-    <img src="./assets/v2s-logo.webp"
-         width="85%"
-         alt="V2S Software Solutions">
-  </picture>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=1000&color=00B8D4&center=true&vCenter=true&width=700&lines=Have+a+Business+Idea%3F;Let%27s+Build+It+Together.;Let%27s+Create+Something+Extraordinary."
+       alt="Let's collaborate" />
 </p>
 
+---
 
-**Code That Solves. Solutions That Scale.**
+## Connect With Us
 
-*Building digital solutions for modern businesses.*
+<p align="center">
+  <a href="https://v2ssoftware.netlify.app/">
+    <img src="https://img.shields.io/badge/Website-Visit_Us-0066CC?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
 
-</div>
+  <a href="https://www.linkedin.com/in/v2ssoftware-solutions/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06162F,50:0066CC,100:00D5DF&height=100&section=footer"/>
+  <a href="mailto:v2ssoftwaresolutions@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Us-08275D?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+<!-- ================= PREMIUM FOOTER ================= -->
+
+<p align="center">
+  <strong>V2S Software Solutions</strong>
+</p>
+
+<p align="center">
+  <strong>Code That Solves. Solutions That Scale.</strong>
+</p>
+
+<p align="center">
+  Building digital solutions for modern businesses.
+</p>
+
+<p align="center">
+  <img width="100%"
+       src="https://capsule-render.vercel.app/api?type=waving&color=0:06162F,35:08275D,70:007BFF,100:00D5DF&height=120&section=footer"
+       alt="V2S Software Solutions footer" />
+</p>
