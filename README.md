@@ -44,7 +44,7 @@
   <a href="https://v2ssoftware.netlify.app/">
     <img src="https://img.shields.io/badge/Visit_Website-0066CC?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
-  <a href="https://www.linkedin.com/in/v2ssoftware-solutions/">
+  <a href="https://www.linkedin.com/company/v2s-software-solution/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:v2ssoftwaresolutions@gmail.com">
@@ -346,7 +346,7 @@ We welcome collaboration with:
     <img src="https://img.shields.io/badge/Website-Visit_Us-0066CC?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
 
-  <a href="https://www.linkedin.com/in/v2ssoftware-solutions/">
+  <a href="https://www.linkedin.com/company/v2s-software-solution/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 
