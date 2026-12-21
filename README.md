@@ -3,7 +3,19 @@
 
 <div align="center">
 
-<img src="./assets/v2s-logo.webp" width="85%" alt="V2S Software Solutions Logo"/>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+            srcset="./assets/v2s-dark-theme.webp">
+    <source media="(prefers-color-scheme: light)"
+            srcset="./assets/v2s-logo.webp">
+    <img src="./assets/v2s-logo.webp"
+         width="85%"
+         alt="V2S Software Solutions">
+  </picture>
+</p>
+
 
 <br/>
 
@@ -203,11 +215,11 @@ We welcome collaboration with:
 
 <div align="center">
 
-[![Website](https://img.shields.io/badge/Website-Visit_Us-0066CC?style=for-the-badge&logo=googlechrome&logoColor=white)](YOUR_WEBSITE_URL)
+[![Website](https://img.shields.io/badge/Website-Visit_Us-0066CC?style=for-the-badge&logo=googlechrome&logoColor=white)](https://v2ssoftware.netlify.app/)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/v2ssoftware-solutions/)
 
-[![Email](https://img.shields.io/badge/Email-Contact_Us-08275D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+[![Email](https://img.shields.io/badge/Email-Contact_Us-08275D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:v2ssoftwaresolutions@gmail.com)
 
 </div>
 
@@ -215,7 +227,19 @@ We welcome collaboration with:
 
 <div align="center">
 
-<img src="./assets/v2s-logo.webp" width="300" alt="V2S Software Solutions"/>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+            srcset="./assets/v2s-dark-theme.webp">
+    <source media="(prefers-color-scheme: light)"
+            srcset="./assets/v2s-logo.webp">
+    <img src="./assets/v2s-logo.webp"
+         width="85%"
+         alt="V2S Software Solutions">
+  </picture>
+</p>
+
 
 **Code That Solves. Solutions That Scale.**
 
