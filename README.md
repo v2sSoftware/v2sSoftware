@@ -74,80 +74,66 @@ To become a trusted technology development partner for businesses, startups and 
 
 ## Our Services
 
+
+## Our Services
+
 <table>
 <tr>
 <td width="50%" valign="top">
+  <img src="https://img.shields.io/badge/Web_Development-0066CC?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Web Development" />
 
-### Web Development
-
-- Corporate websites
-- E-commerce platforms
-- Business web applications
-- Responsive websites
-- Progressive web applications
-
+  - Corporate websites
+  - Web applications
+  - E-commerce platforms
+  - Responsive web design
 </td>
 <td width="50%" valign="top">
+  <img src="https://img.shields.io/badge/Mobile_Apps-007BFF?style=for-the-badge&logo=android&logoColor=white" alt="Mobile App Development" />
 
-### Mobile App Development
-
-- Android applications
-- iOS applications
-- Cross-platform applications
-- Business mobile apps
-- API integration
-
+  - Android and iOS apps
+  - Cross-platform applications
+  - Business mobile apps
+  - API integration
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+  <img src="https://img.shields.io/badge/Custom_Software-08275D?style=for-the-badge&logo=github&logoColor=white" alt="Custom Software Development" />
 
-### Custom Software Development
-
-- Enterprise applications
-- CRM & ERP systems
-- Inventory management
-- Admin dashboards
-- Business management systems
-
+  - Business management systems
+  - CRM and ERP solutions
+  - Inventory management
+  - Admin dashboards
 </td>
 <td width="50%" valign="top">
+  <img src="https://img.shields.io/badge/Automation-008DB5?style=for-the-badge&logo=githubactions&logoColor=white" alt="Business Automation" />
 
-### Business Automation
-
-- Workflow automation
-- Process optimization
-- System integration
-- API development
-- Digital transformation
-
+  - Workflow automation
+  - Process optimization
+  - System integration
+  - API development
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+  <img src="https://img.shields.io/badge/UI%2FUX_Design-0066CC?style=for-the-badge&logo=figma&logoColor=white" alt="UI/UX Design" />
 
-### UI/UX Design
-
-- User interface design
-- Wireframing
-- Interactive prototypes
-- Design systems
-- User experience optimization
-
+  - User interface design
+  - Wireframing
+  - Interactive prototypes
+  - Design systems
 </td>
 <td width="50%" valign="top">
+  <img src="https://img.shields.io/badge/Support_%26_Maintenance-08275D?style=for-the-badge&logo=dependabot&logoColor=white" alt="Support and Maintenance" />
 
-### Maintenance & Support
-
-- Software maintenance
-- Performance optimization
-- Feature enhancements
-- Technical support
-- Application updates
-
+  - Software maintenance
+  - Performance optimization
+  - Feature enhancements
+  - Technical support
 </td>
 </tr>
 </table>
+
 
 ---
 
@@ -221,74 +207,60 @@ To become a trusted technology development partner for businesses, startups and 
 
 ## Software Solutions
 
+
+## Software Solutions
+
 <table>
 <tr>
 <td width="50%" valign="top">
+  <img src="https://img.shields.io/badge/E--commerce-0066CC?style=for-the-badge&logo=shopify&logoColor=white" alt="E-commerce" />
 
-### E-commerce Solutions
-
-- Online shopping platforms
-- Product management
-- Order management
-- Payment integration
-
+  Online stores, product catalogs and order management.
 </td>
 <td width="50%" valign="top">
+  <img src="https://img.shields.io/badge/Inventory-007BFF?style=for-the-badge&logo=databricks&logoColor=white" alt="Inventory Management" />
 
-### Inventory Management
-
-- Stock tracking
-- Warehouse management
-- Purchase management
-- Inventory reports
-
+  Stock tracking, purchasing and warehouse management.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+  <img src="https://img.shields.io/badge/CRM-08275D?style=for-the-badge&logo=salesforce&logoColor=white" alt="CRM" />
 
-### CRM Solutions
-
-- Customer management
-- Lead tracking
-- Sales pipeline
-- Customer analytics
-
+  Lead tracking, customer relationships and sales pipelines.
 </td>
 <td width="50%" valign="top">
+  <img src="https://img.shields.io/badge/ERP-008DB5?style=for-the-badge&logo=odoo&logoColor=white" alt="ERP" />
 
-### ERP Solutions
-
-- Business operations
-- Employee management
-- Financial management
-- Integrated reporting
-
+  Connected business operations and integrated reporting.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+  <img src="https://img.shields.io/badge/POS_%26_Billing-0066CC?style=for-the-badge&logo=googlepay&logoColor=white" alt="POS and Billing" />
 
-### POS & Billing Systems
-
-- Retail billing
-- Invoice generation
-- Sales management
-- Transaction reports
-
+  Retail billing, invoicing and sales management.
 </td>
 <td width="50%" valign="top">
+  <img src="https://img.shields.io/badge/Booking_Systems-007BFF?style=for-the-badge&logo=googlecalendar&logoColor=white" alt="Booking Systems" />
 
-### Booking Systems
+  Appointment scheduling, reservations and notifications.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <img src="https://img.shields.io/badge/Analytics-08275D?style=for-the-badge&logo=googleanalytics&logoColor=white" alt="Analytics" />
 
-- Appointment scheduling
-- Reservation management
-- Automated notifications
-- Admin dashboards
+  Business dashboards, reporting and performance insights.
+</td>
+<td width="50%" valign="top">
+  <img src="https://img.shields.io/badge/Mobile_Apps-008DB5?style=for-the-badge&logo=flutter&logoColor=white" alt="Mobile Apps" />
 
+  Mobile applications tailored to business needs.
 </td>
 </tr>
 </table>
+
 
 ---
 
@@ -330,17 +302,22 @@ To become a trusted technology development partner for businesses, startups and 
 
 ---
 
+
 ## GitHub Activity
 
 <p align="center">
-  <img width="49%"
-       src="https://github-readme-stats.vercel.app/api?username=v2ssoftwaresolutions&show_icons=true&hide_border=true&bg_color=06162F&title_color=00B8D4&text_color=FFFFFF&icon_color=007BFF"
-       alt="GitHub statistics" />
-
-  <img width="49%"
-       src="https://github-readme-stats.vercel.app/api/top-langs/?username=v2ssoftwaresolutions&layout=compact&hide_border=true&bg_color=06162F&title_color=00B8D4&text_color=FFFFFF"
-       alt="Most used languages" />
+  <img
+    width="48%"
+    src="https://github-readme-stats.vercel.app/api?username=v2ssoftwaresolutions&show_icons=true&hide_border=true&bg_color=06162F&title_color=00B8D4&text_color=FFFFFF&icon_color=007BFF"
+    alt="V2S GitHub statistics"
+  />
+  <img
+    width="48%"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=v2ssoftwaresolutions&layout=compact&hide_border=true&bg_color=06162F&title_color=00B8D4&text_color=FFFFFF"
+    alt="Most used languages in public repositories"
+  />
 </p>
+
 
 ---
 
