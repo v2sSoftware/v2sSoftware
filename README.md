@@ -308,12 +308,12 @@ To become a trusted technology development partner for businesses, startups and 
 <p align="center">
   <img
     width="48%"
-    src="https://github-readme-stats.vercel.app/api?username=v2ssoftwaresolutions&show_icons=true&hide_border=true&bg_color=06162F&title_color=00B8D4&text_color=FFFFFF&icon_color=007BFF"
+    src="https://github-readme-stats.vercel.app/api?username=v2sSoftware&show_icons=true&hide_border=true&bg_color=06162F&title_color=00B8D4&text_color=FFFFFF&icon_color=007BFF"
     alt="V2S GitHub statistics"
   />
   <img
     width="48%"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=v2ssoftwaresolutions&layout=compact&hide_border=true&bg_color=06162F&title_color=00B8D4&text_color=FFFFFF"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=v2sSoftware&layout=compact&hide_border=true&bg_color=06162F&title_color=00B8D4&text_color=FFFFFF"
     alt="Most used languages in public repositories"
   />
 </p>
